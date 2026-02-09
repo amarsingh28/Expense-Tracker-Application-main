@@ -1,0 +1,83 @@
+# ================================
+# Flutter / Dart / Pub
+# ================================
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+
+# Generated files
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# ================================
+# Android
+# ================================
+.gradle/
+local.properties
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ================================
+# iOS
+# ================================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# ================================
+# Firebase (SECRET FILES)
+# ================================
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# ================================
+# Environment / Secrets
+# ================================
+.env
+.env.*
+*.keystore
+*.jks
+
+# ================================
+# VS Code / IDEs
+# ================================
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ================================
+# System Files
+# ================================
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.pyc
+*.class
+
+# ================================
+# Misc
+# ================================
+.history
+.svn/
+.atom/
+.build/
+.buildlog/
+migrate_working_dir/
+.swiftpm/
+
+# Symbolication
+app.*.symbols
+
+# Obfuscation maps
+app.*.map.json
